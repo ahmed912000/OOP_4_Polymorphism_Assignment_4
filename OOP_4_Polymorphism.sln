@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OOP_4_Polymorphism", "OOP_4_Polymorphism\OOP_4_Polymorphism.csproj", "{CAAD4126-D76A-47ED-9BA1-F33A29E8FB1F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CAAD4126-D76A-47ED-9BA1-F33A29E8FB1F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CAAD4126-D76A-47ED-9BA1-F33A29E8FB1F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CAAD4126-D76A-47ED-9BA1-F33A29E8FB1F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CAAD4126-D76A-47ED-9BA1-F33A29E8FB1F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C08805BE-4248-4777-AEC5-D0710E3EA7C6}
+	EndGlobalSection
+EndGlobal
